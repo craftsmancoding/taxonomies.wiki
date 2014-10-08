@@ -1,3 +1,7 @@
-# Navigation
+# Snippets
 
-* 
+* [[getPagesByTerm]]
+* [[getPageTerms]]
+* [[getTagCloud]]
+* [[getTaxonomies]]
+
