@@ -7,8 +7,7 @@ Install this package via the MODX package manager.
 ## Advanced Installation (Developers Only)
 
 
-This package was built using Repoman (https://github.com/craftsmancoding/repoman) to make it easier
-for others to contribute to the code.
+This package was built using Repoman (https://github.com/craftsmancoding/repoman).
 
 To install the package using Repoman:
 
@@ -27,3 +26,7 @@ To install the package using Repoman:
     php path/to/repoman/repoman install path/to/taxonomies/
 
 This will create the necessary objects and custom tables.
+
+**Note:** if you are installing to a MAMP environment, you must be especially careful of the permissions.
+It is recommended to run the repoman installation as the admin user (i.e. the same privileged user that
+Apache will run as).
