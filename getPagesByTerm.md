@@ -17,7 +17,7 @@ Specify a summary of a specific term:
     
 Specify a custom format:
 
-    [[getPagesByTerm? &term_id=`123`]]
+    [[getPagesByTerm? &innerTpl=`<li><a href="[[~[[+Page.id]]]]">[[+Page.pagetitle]]</a></li>`]]
 
 Show a message if no matches:
 
@@ -27,10 +27,10 @@ Show a message if no matches:
 
 * **outerTpl** Format the Outer Wrapper of List using a Chunk or a formatting string. (Optional).  Default: `<ul>[[+content]]</ul>`
 * **innerTpl** Format the Inner Item of List using a Chunk or a formatting string.  Default: `<li><a href="[[~[[+Page.id]]]]">[[+Page.pagetitle]]</a></li></li>`
-* **term_id** (optional: defaults to the current page id)
+* **term_id** Page id of the term (optional: defaults to the current page id)
 * **classname** (optional: default PageTerm)
 * **debug** (optional: if set, will output debugging info including raw SQL query and parameter list)
 * **limit** Limit the result
  
-Note that the innerTpl placeholders use a prefix of "Page.".  This is a by-product of the underlying SQL join
+Note that the innerTpl placeholders use a prefix of `Page.` -- this is a by-product of the underlying SQL join
 that joins from the PageTerms to the Page.
