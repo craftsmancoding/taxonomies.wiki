@@ -2,7 +2,10 @@
 
 Install this package via the MODX package manager.
 
+Alternatively, you can download a package zip file from the source code's "builds" directory: 
+https://github.com/craftsmancoding/taxonomies/tree/master/builds
 
+**This package REQUIRES PHP 5.3 or greater!!!**  
 
 ## Advanced Installation (Developers Only)
 

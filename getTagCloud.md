@@ -1,6 +1,6 @@
 # getTagCloud
 
-Returns a list of terms and count how many pages are in each one.
+Returns a list of terms and count how many pages are in each one.  Similar to [[getPageTerm]] but this includes a page count.
 
 ## Usage
 
