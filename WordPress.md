@@ -19,7 +19,7 @@ terms as items in a dropdown list and the Taxonomy as the title to the list.  E.
  acknowledge that yes, this distinction gets blurry, but the purpose of of taxonomies is to aid in *classification* so
  you can more easily find your data.
  
- ## Term List
+## Term List
  
  In most blogs, you are so used to seeing a list of terms for the current page that you sometimes skip right over it.  
  Look closely and you'll see something like the following tacked onto an article:
