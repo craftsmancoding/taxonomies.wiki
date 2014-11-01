@@ -4,10 +4,13 @@ Returns a list of terms the given page is using.  This is similar to [[getTagClo
 
 ## Usage
 
-Commonly, this Snippet would be placed either on the page that is being classified by Taxonomy Terms, or on the Template
-used by that page.
+Commonly, this Snippet would be placed either on the page that is being classified by Taxonomy Terms, or on the Template used by that page.
 
     [[getPageTerms]]
+
+It is important to note that unless you specify a taxonomy, all terms are returned.  If you wish to show only Categories (and not Tags), then you would modify the Snippet call to explicitly reference the page ID of the Categories page, e.g.
+
+    [[getPageTerms? &taxonomy_id=`123`]]
 
 ### Parameters
 
