@@ -10,8 +10,10 @@ Commonly you would put this Snippet on the pages being classified or on the temp
 
 You can specify some custom formatting:
 
-    [[getTagCloud? &innerTpl=`<span class="myclass"><a href="[[~[[+id]]]]">[[+pagetitle]]</a>: ([[+count]])</span>`
-            &outerTpl=`<div id="tagcloud">[[+content]]`]]
+    [[getTagCloud? 
+        &innerTpl=`<span class="myclass"><a href="[[~[[+id]]]]">[[+pagetitle]]</a>: ([[+count]])</span>`
+        &outerTpl=`<div id="tagcloud">[[+content]]`
+    ]]
 
 > **REMEMBER:** the placeholders available to the &innerTpl Chunk/formatting-string are limited to `[[+id]]`, `[[+pagetitle]]`, and `[[+count]]`
 
