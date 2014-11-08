@@ -1,3 +1,9 @@
+# Intro
+
+* [[Home]]
+* [[Installation]]
+* [[SystemSettings]]
+
 # Snippets
 
 * [[getPagesByTerm]]
@@ -5,3 +11,6 @@
 * [[getTagCloud]]
 * [[getTaxonomies]]
 
+# Tutorials
+
+* [WordPress Comparison](WordPress) 
