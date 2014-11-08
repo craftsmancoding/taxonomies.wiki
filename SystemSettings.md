@@ -15,4 +15,4 @@ This is a "blacklist" type of functionality.
 ## taxonomies.skip_templates
 
 Use this setting to refine the controls over when the Taxonomies tab appears.  This filter is applied *after* the `taxonomies.skip_class_keys` setting.
-
+This is a "blacklist" type of functionality.
