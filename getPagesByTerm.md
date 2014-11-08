@@ -17,7 +17,9 @@ Specify a summary of a specific term:
     
 Specify a custom format:
 
-    [[getPagesByTerm? &innerTpl=`<li><a href="[[~[[+Page.id]]]]">[[+Page.pagetitle]]</a></li>`]]
+    [[getPagesByTerm? 
+        &innerTpl=`<li><a href="[[~[[+Page.id]]]]">[[+Page.pagetitle]]</a></li>`
+    ]]
 
 Show a message if no matches:
 

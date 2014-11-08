@@ -1,6 +1,6 @@
 # getTagCloud
 
-Returns a list of terms and count how many pages are in each one.  Similar to [[getPageTerm]] but this includes a page count.
+Returns a list of terms and count how many pages are in each one.  Similar to [[getPageTerms]] but this includes a page count.
 
 ## Usage
 
@@ -10,8 +10,10 @@ Commonly you would put this Snippet on the pages being classified or on the temp
 
 You can specify some custom formatting:
 
-    [[getTagCloud? &innerTpl=`<span class="myclass"><a href="[[~[[+id]]]]">[[+pagetitle]]</a>: ([[+count]])</span>`
-            &outerTpl=`<div id="tagcloud">[[+content]]`]]
+    [[getTagCloud? 
+        &innerTpl=`<span class="myclass"><a href="[[~[[+id]]]]">[[+pagetitle]]</a>: ([[+count]])</span>`
+        &outerTpl=`<div id="tagcloud">[[+content]]`
+    ]]
 
 > **REMEMBER:** the placeholders available to the &innerTpl Chunk/formatting-string are limited to `[[+id]]`, `[[+pagetitle]]`, and `[[+count]]`
 
