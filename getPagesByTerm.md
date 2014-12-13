@@ -11,6 +11,8 @@ Returns a list of pages associated with the given term or its children.
 * **&classname** (string) Set this if you have created a custom join table used to associate taxonomy terms with something other than pages. (optional: default PageTerm)
 * **&debug** (boolean)  if set, will output debugging info including raw SQL query and parameter list. 
 * **&limit** (integer) Limit the result
+* **&sort** (string) Sample Value, Page.id, Page.pagetitle. Just Add Page before the actual field name.
+* **&dir** (string) ASC or DESC, default to ASC.
  
 Note that the innerTpl placeholders use a prefix of `Page.` -- this is a by-product of the underlying SQL join
 that joins from the PageTerms to the Page.  See usage examples below.
