@@ -23,6 +23,6 @@ You can specify some custom formatting:
 * **innerTpl** Format the Inner Item of List using a Chunk or a formatting string. The placeholders available here are very limited to keep the Snippet fast. They include only id, pagetitle, and count. Default: `<li><a href="[[~[[+id]]]]">[[+pagetitle]]</a> <strong>([[+count]])</strong></li>`
 * **limit** Limit the result, default to 10 : setting it to 0 will show all
 * **includeEmpty** include all terms (disregard if it's assigned to certain page)
-* **sortByCount** set this to 1, if you want to sort the Tags by pages count: Default to 0
-* **sortCountDir** if sortByCount is set to 1, sort direction : Default to DESC
+* **sort** column to sort by. Current possible values are pagetitle, id, or count.
+* **dir** Sort direction (applied if `sort` specified): Default to DESC
  
