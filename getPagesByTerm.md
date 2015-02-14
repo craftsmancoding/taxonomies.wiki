@@ -13,9 +13,8 @@ Returns a list of pages associated with the given term or its children.
 * **&limit** (integer) Limit the result
 * **&sort** (string) Sample Value, Page.id, Page.pagetitle. Just Add Page before the actual field name.
 * **&dir** (string) ASC or DESC, default to ASC.
-* **&noresultTpl** (string) Format No Pages Returned.  Default: `No Pages Found.`. You can supply this with a chunk name or an inline html.
-Note that the innerTpl placeholders use a prefix of `Page.` -- this is a by-product of the underlying SQL join
-that joins from the PageTerms to the Page.  See usage examples below.
+
+Note that the placeholders in the `innerTpl` Chunk use a prefix of `Page.` -- this is a by-product of the underlying SQL join that joins from the PageTerms to the Page.  See usage examples below.
 
 ## Usage
 
